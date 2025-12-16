@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Card styling for elevation */
+        .card {
+            background: #f9f9f9;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* Video styling */
+        video {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        /* Music section */
+        .music-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 songs per row */
+            gap: 30px;
+        }
+
+        .music-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .music-item img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .music-item audio {
+            width: 300px; /* longer audio control */
+        }
+
+        /* Photo album section */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 200px;        /* match song size */
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="activities.html">Activities</a>
+    </nav>
+
+    <div class="container">
+
+        <h1>My Profile</h1>
+
+        <!-- VIDEO SECTION -->
+        <section class="card">
+            <h2>My Video</h2>
+            <video controls>
+                <source src="img/my video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- MUSIC SECTION -->
+        <section class="card">
+            <h2>My Favorite Music</h2>
+            <div class="music-list">
+                <div class="music-item">
+                    <img src="img/song1.jpg" alt="Song 1">
+                    <audio controls src="song1.mp3"></audio>
+                </div>
+
+                <div class="music-item">
+                    <img src="img/song2.jpg" alt="Song 2">
+                    <audio controls src="song2.mp3"></audio>
+                </div>
+
+                <div class="music-item">
+                    <img src="img/song3.jpg" alt="Song 3">
+                    <audio controls src="song3.mp3"></audio>
+                </div>
+
+                <div class="music-item">
+                    <img src="img/song4.jpg" alt="Song 4">
+                    <audio controls src="song4.mp3"></audio>
+                </div>
+
+                <div class="music-item">
+                    <img src="img/song5.jpg" alt="Song 5">
+                    <audio controls src="song5.mp3"></audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHOTO ALBUM SECTION -->
+        <section class="card">
+            <h2>My Photo Album</h2>
+            <p>These photos represent my personality, interests, and memories.</p>
+
+            <div class="gallery">
+                <img src="img/album1.jpg" alt="Photo 1">
+                <img src="img/album2.jpg" alt="Photo 2">
+                <img src="img/album3.jpg" alt="Photo 3">
+                <img src="img/album4.jpg" alt="Photo 4">
+                <img src="img/album5.jpg" alt="Photo 5">
+                <img src="img/album6.jpg" alt="Photo 6">
+            </div>
+        </section>
+
+        <!-- BIO SECTION -->
+        <section class="card">
+            <h2>My Bio</h2>
+            <p><strong>Favorite Quote:</strong> "Believe in yourself."</p>
+            <p><strong>Year & Section:</strong> UCOS 1-2</p>
+            <p><strong>School:</strong> Emilio Aguinaldo College-Cavite</p>
+        </section>
+
+    </div>
+
+</body>
+</html>
